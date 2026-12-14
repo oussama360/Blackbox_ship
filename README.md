@@ -48,12 +48,6 @@ A simple cross-platform desktop application that:
   1. Capturing elusive intermittent failures
   2. Cheap, scalable data collection for AI/IoT model training
 
-## The Ask
-We are raising **$20,000** to deliver a production-ready product that can be sold in volume. This covers:
-- Final hardware design, testing, and certification
-- Robust firmware
-- Cross-platform extraction software
-- First production batch and initial go-to-market
 
 ---
 
